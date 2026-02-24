@@ -1,5 +1,3 @@
-### Video Demo
-https://youtu.be/eKgoacCx-G4
 
 ### Environment Variables:
 
@@ -14,5 +12,4 @@ VITE_FIREBASE_APPID = from firebase
 VITE_STRIPE_PUB_KEY = from stripe
 ```
 
-### Backend repository:
-https://github.com/diljotsingh04/primereads-backend
+
